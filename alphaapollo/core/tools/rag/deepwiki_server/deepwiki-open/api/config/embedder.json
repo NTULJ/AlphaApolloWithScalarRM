@@ -1,0 +1,21 @@
+{
+  "embedder": {
+    "client_class": "OpenAIClient",
+    "initialize_kwargs": {
+      "base_url": "http://localhost:10088/v1/",
+      "api_key": "1234"
+    },
+    "batch_size": 256,
+    "model_kwargs": {
+      "model": "/workspace/s/ddn/gemini/gemini-sharedata/space/wqmu4k88unnm/Models/Qwen3-Embedding-8B"
+    }
+  },
+  "retriever": {
+    "top_k": 25
+  },
+  "text_splitter": {
+    "split_by": "word",
+    "chunk_size": 1000,
+    "chunk_overlap": 200
+  }
+}
